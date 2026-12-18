@@ -1,0 +1,510 @@
+{
+  "shot_id": "7B",
+  "output_key": "7B",
+  "pilot": false,
+  "frames": 32,
+  "width": 768,
+  "height": 432,
+  "oom_fallback_used": false,
+  "seed": 1014,
+  "camera_lora": "ZoomIn",
+  "motion_lora_file": "v2_lora_ZoomIn.ckpt",
+  "has_dozer": true,
+  "motion_settings": {
+    "ipadapter_weight": 0.7,
+    "ipadapter_start_at": 0.25,
+    "ipadapter_end_at": 1.0,
+    "ipadapter_weight_type": "weak input",
+    "ipadapter_embeds_scaling": "V only",
+    "fuse_method": "pyramid",
+    "motion_scale": 1.05
+  },
+  "interframe_diff": {
+    "mean": 45.6728,
+    "min": 23.3247,
+    "max": 72.6004,
+    "diffs": [
+      43.8356,
+      44.2377,
+      55.2314,
+      45.8471,
+      72.6004,
+      66.937,
+      53.8979,
+      67.3206,
+      59.5707,
+      65.73,
+      70.7738,
+      68.741,
+      57.5131,
+      41.8122,
+      36.6967,
+      37.8598,
+      38.4764,
+      26.4254,
+      37.7846,
+      38.9544,
+      23.3247,
+      41.4379,
+      31.2333,
+      36.0799,
+      45.4248,
+      47.7749,
+      28.3767,
+      27.4137,
+      36.2249,
+      36.7132,
+      31.6075
+    ]
+  },
+  "openpose_video": null,
+  "depth_image": null,
+  "face_fix_mode": "mediapipe",
+  "mediapipe_detected_frames": 31,
+  "stage1_duration_s": 431.2,
+  "stage2_duration_s": 507.8,
+  "total_duration_s": 940.61,
+  "stage1_prompt_id": "9e642d57-7747-4275-bd73-b0a1ed3f0ef7",
+  "stage2_prompt_id": "ccf23066-b963-4e46-b57b-c9d1087ec713",
+  "frames_dir": "output/shots/7B/frames",
+  "base_frames_dir": "output/shots/7B/base_frames",
+  "video_path": "output/shots/7B/7B.mp4",
+  "preview_grid_path": "output/shots/7B/preview_grid.png",
+  "memory_summary": {
+    "samples": 1829,
+    "peak_comfy_rss_bytes": 6150881280,
+    "peak_comfy_rss_mb": 5865.94,
+    "peak_self_rss_bytes": 71729152,
+    "peak_self_rss_mb": 68.41,
+    "min_comfy_ram_free_bytes": 740818944,
+    "min_comfy_ram_free_mb": 706.5
+  },
+  "post_free_memory": {
+    "timestamp": 1797507537.466155,
+    "comfy_pids": [
+      1480
+    ],
+    "comfy_rss_bytes": 986480640,
+    "comfy_rss_mb": 940.78,
+    "self_rss_bytes": 30801920,
+    "self_rss_mb": 29.38,
+    "system_available_bytes": 11815059456,
+    "system_total_bytes": 17179869184,
+    "comfy_ram_free_bytes": 11815059456,
+    "comfy_ram_total_bytes": 17179869184,
+    "device_name": "mps",
+    "device_vram_free_bytes": 11815059456,
+    "device_vram_total_bytes": 17179869184
+  },
+  "workflows": {
+    "stage1": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "toonyou_beta6.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "text": "2D hand-drawn cartoon, clean bold outlines, flat cel shading, painted background, warm skin tones, cold steel enemies, Private Dozer, thin young soldier, half-closed sleepy eyes, messy black hair, oversized helmet tilted back, wrinkled olive uniform, cracked phone smiling as his phone charges, war machines behind him powering down into darkness, medium, eye level, Private Dozer at far left and lower frame",
+          "clip": [
+            "1",
+            1
+          ]
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "text": "text, watermark, logo, extra fingers, extra limbs, deformed face, blurry, gore, 3D render, photorealistic, photograph",
+          "clip": [
+            "1",
+            1
+          ]
+        }
+      },
+      "4": {
+        "class_type": "EmptyLatentImage",
+        "inputs": {
+          "width": 768,
+          "height": 432,
+          "batch_size": 32
+        }
+      },
+      "10": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "dozer_ref_1.png"
+        }
+      },
+      "11": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "dozer_ref_2.png"
+        }
+      },
+      "12": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "dozer_ref_3.png"
+        }
+      },
+      "13": {
+        "class_type": "ImageBatch",
+        "inputs": {
+          "image1": [
+            "10",
+            0
+          ],
+          "image2": [
+            "11",
+            0
+          ]
+        }
+      },
+      "14": {
+        "class_type": "ImageBatch",
+        "inputs": {
+          "image1": [
+            "13",
+            0
+          ],
+          "image2": [
+            "12",
+            0
+          ]
+        }
+      },
+      "15": {
+        "class_type": "IPAdapterModelLoader",
+        "inputs": {
+          "ipadapter_file": "ip-adapter-plus_sd15.safetensors"
+        }
+      },
+      "16": {
+        "class_type": "CLIPVisionLoader",
+        "inputs": {
+          "clip_name": "CLIP-ViT-H-14-laion2B-s32B-b79K.safetensors"
+        }
+      },
+      "17": {
+        "class_type": "IPAdapterAdvanced",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "ipadapter": [
+            "15",
+            0
+          ],
+          "image": [
+            "14",
+            0
+          ],
+          "weight": 0.7,
+          "weight_type": "weak input",
+          "combine_embeds": "average",
+          "start_at": 0.25,
+          "end_at": 1.0,
+          "embeds_scaling": "V only",
+          "clip_vision": [
+            "16",
+            0
+          ]
+        }
+      },
+      "20": {
+        "class_type": "ADE_AnimateDiffUniformContextOptions",
+        "inputs": {
+          "context_length": 16,
+          "context_stride": 1,
+          "context_overlap": 4,
+          "context_schedule": "uniform",
+          "closed_loop": false,
+          "fuse_method": "pyramid"
+        }
+      },
+      "23": {
+        "class_type": "ADE_MultivalDynamic",
+        "inputs": {
+          "float_val": 1.05
+        }
+      },
+      "21": {
+        "class_type": "ADE_AnimateDiffLoRALoader",
+        "inputs": {
+          "name": "v2_lora_ZoomIn.ckpt",
+          "strength": 0.7
+        }
+      },
+      "22": {
+        "class_type": "ADE_AnimateDiffLoaderGen1",
+        "inputs": {
+          "model": [
+            "17",
+            0
+          ],
+          "model_name": "animatediff_lightning_4step_comfyui.safetensors",
+          "beta_schedule": "sqrt_linear (AnimateDiff)",
+          "context_options": [
+            "20",
+            0
+          ],
+          "scale_multival": [
+            "23",
+            0
+          ],
+          "motion_lora": [
+            "21",
+            0
+          ]
+        }
+      },
+      "40": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "22",
+            0
+          ],
+          "seed": 1014,
+          "steps": 4,
+          "cfg": 1.5,
+          "sampler_name": "euler",
+          "scheduler": "sgm_uniform",
+          "positive": [
+            "2",
+            0
+          ],
+          "negative": [
+            "3",
+            0
+          ],
+          "latent_image": [
+            "4",
+            0
+          ],
+          "denoise": 1.0
+        }
+      },
+      "41": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "40",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "42": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "41",
+            0
+          ],
+          "filename_prefix": "shots/7B_base/frame"
+        }
+      },
+      "43": {
+        "class_type": "VHS_VideoCombine",
+        "inputs": {
+          "images": [
+            "41",
+            0
+          ],
+          "frame_rate": 8.0,
+          "loop_count": 0,
+          "filename_prefix": "shots/7B_base/preview",
+          "format": "video/h264-mp4",
+          "pix_fmt": "yuv420p",
+          "crf": 19,
+          "save_metadata": true,
+          "trim_to_audio": false,
+          "pingpong": false,
+          "save_output": true
+        }
+      }
+    },
+    "stage2": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "toonyou_beta6.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "text": "2D hand-drawn cartoon, clean bold outlines, flat cel shading, painted background, warm skin tones, cold steel enemies, Private Dozer, thin young soldier, half-closed sleepy eyes, messy black hair, oversized helmet tilted back, wrinkled olive uniform, cracked phone smiling as his phone charges, war machines behind him powering down into darkness, medium, eye level, Private Dozer at far left and lower frame",
+          "clip": [
+            "1",
+            1
+          ]
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "text": "text, watermark, logo, extra fingers, extra limbs, deformed face, blurry, gore, 3D render, photorealistic, photograph",
+          "clip": [
+            "1",
+            1
+          ]
+        }
+      },
+      "4": {
+        "class_type": "VHS_LoadImagesPath",
+        "inputs": {
+          "directory": "/Users/nawaidsiddiquirasha/Documents/Antigravity Projects/Weakest Soldier/output/shots/7B/base_frames",
+          "image_load_cap": 32,
+          "skip_first_images": 0,
+          "select_every_nth": 1
+        }
+      },
+      "5": {
+        "class_type": "ImpactImageBatchToImageList",
+        "inputs": {
+          "image": [
+            "4",
+            0
+          ]
+        }
+      },
+      "10": {
+        "class_type": "MediaPipe-FaceMeshPreprocessor",
+        "inputs": {
+          "image": [
+            "4",
+            0
+          ],
+          "max_faces": 10,
+          "min_confidence": 0.45,
+          "resolution": 768
+        }
+      },
+      "11": {
+        "class_type": "ImpactImageBatchToImageList",
+        "inputs": {
+          "image": [
+            "10",
+            0
+          ]
+        }
+      },
+      "12": {
+        "class_type": "MediaPipeFaceMeshToSEGS",
+        "inputs": {
+          "image": [
+            "11",
+            0
+          ],
+          "crop_factor": 3.0,
+          "bbox_fill": false,
+          "crop_min_size": 32,
+          "drop_size": 24,
+          "dilation": 10,
+          "face": true,
+          "mouth": false,
+          "left_eyebrow": false,
+          "left_eye": false,
+          "left_pupil": false,
+          "right_eyebrow": false,
+          "right_eye": false,
+          "right_pupil": false
+        }
+      },
+      "20": {
+        "class_type": "DetailerForEach",
+        "inputs": {
+          "image": [
+            "5",
+            0
+          ],
+          "segs": [
+            "12",
+            0
+          ],
+          "model": [
+            "1",
+            0
+          ],
+          "clip": [
+            "1",
+            1
+          ],
+          "vae": [
+            "1",
+            2
+          ],
+          "guide_size": 384.0,
+          "guide_size_for": true,
+          "max_size": 512.0,
+          "seed": 1014,
+          "steps": 16,
+          "cfg": 5.5,
+          "sampler_name": "euler",
+          "scheduler": "karras",
+          "positive": [
+            "2",
+            0
+          ],
+          "negative": [
+            "3",
+            0
+          ],
+          "denoise": 0.25,
+          "feather": 16,
+          "noise_mask": true,
+          "force_inpaint": true,
+          "wildcard": "",
+          "cycle": 1
+        }
+      },
+      "21": {
+        "class_type": "ImageListToImageBatch",
+        "inputs": {
+          "images": [
+            "20",
+            0
+          ]
+        }
+      },
+      "22": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "21",
+            0
+          ],
+          "filename_prefix": "shots/7B_final/frame"
+        }
+      },
+      "23": {
+        "class_type": "VHS_VideoCombine",
+        "inputs": {
+          "images": [
+            "21",
+            0
+          ],
+          "frame_rate": 8.0,
+          "loop_count": 0,
+          "filename_prefix": "shots/7B_final/preview",
+          "format": "video/h264-mp4",
+          "pix_fmt": "yuv420p",
+          "crf": 19,
+          "save_metadata": true,
+          "trim_to_audio": false,
+          "pingpong": false,
+          "save_output": true
+        }
+      }
+    }
+  }
+}

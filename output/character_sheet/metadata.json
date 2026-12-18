@@ -1,0 +1,105 @@
+{
+  "checkpoint": "toonyou_beta6.safetensors",
+  "constants": {
+    "DOZER": "Private Dozer, thin young soldier, half-closed sleepy eyes, messy black hair, oversized helmet tilted back, wrinkled olive uniform, cracked phone",
+    "STYLE": "2D hand-drawn cartoon, clean bold outlines, flat cel shading, painted background, warm skin tones, cold steel enemies",
+    "NEGATIVE": "text, watermark, logo, extra fingers, extra limbs, deformed face, blurry, gore, 3D render, photorealistic, photograph"
+  },
+  "sampling": {
+    "width": 512,
+    "height": 768,
+    "steps": 24,
+    "cfg": 7.0,
+    "sampler_name": "dpmpp_2m",
+    "scheduler": "karras"
+  },
+  "views": [
+    {
+      "key": "view_1_front",
+      "label": "View 1: Front",
+      "path": "output/character_sheet/view_1_front.png",
+      "seed": 611,
+      "width": 512,
+      "height": 768,
+      "steps": 24,
+      "cfg": 7.0,
+      "sampler_name": "dpmpp_2m",
+      "scheduler": "karras",
+      "checkpoint": "toonyou_beta6.safetensors",
+      "prompt": "1boy, army helmet, Private Dozer, thin young soldier, half-closed sleepy eyes, messy black hair, oversized helmet tilted back, wrinkled olive uniform, cracked phone, full body front, hands in pockets, gray background, 2D hand-drawn cartoon, clean bold outlines, flat cel shading, painted background, warm skin tones, cold steel enemies",
+      "suffix": "full body front, hands in pockets, gray background",
+      "negative_prompt": "text, watermark, logo, extra fingers, extra limbs, deformed face, blurry, gore, 3D render, photorealistic, photograph"
+    },
+    {
+      "key": "view_2_side",
+      "label": "View 2: Side",
+      "path": "output/character_sheet/view_2_side.png",
+      "seed": 712,
+      "width": 512,
+      "height": 768,
+      "steps": 24,
+      "cfg": 7.0,
+      "sampler_name": "dpmpp_2m",
+      "scheduler": "karras",
+      "checkpoint": "toonyou_beta6.safetensors",
+      "prompt": "1boy, (wearing army helmet:1.2), Private Dozer, thin young soldier, half-closed sleepy eyes, messy black hair, oversized helmet tilted back, wrinkled olive uniform, cracked phone, full body standing boots, side profile facing right, 2D hand-drawn cartoon, clean bold outlines, flat cel shading, painted background, warm skin tones, cold steel enemies",
+      "suffix": "full body standing boots, side profile facing right",
+      "negative_prompt": "text, watermark, logo, extra fingers, extra limbs, deformed face, blurry, gore, 3D render, photorealistic, photograph"
+    },
+    {
+      "key": "view_3_three_quarter",
+      "label": "View 3: Three-Quarter",
+      "path": "output/character_sheet/view_3_three_quarter.png",
+      "seed": 603,
+      "width": 512,
+      "height": 768,
+      "steps": 24,
+      "cfg": 7.0,
+      "sampler_name": "dpmpp_2m",
+      "scheduler": "karras",
+      "checkpoint": "toonyou_beta6.safetensors",
+      "prompt": "1boy, army helmet, Private Dozer, thin young soldier, half-closed sleepy eyes, messy black hair, oversized helmet tilted back, wrinkled olive uniform, cracked phone, three-quarter view, hands in pockets, plain gray background, 2D hand-drawn cartoon, clean bold outlines, flat cel shading, painted background, warm skin tones, cold steel enemies",
+      "suffix": "three-quarter view, hands in pockets, plain gray background",
+      "negative_prompt": "text, watermark, logo, extra fingers, extra limbs, deformed face, blurry, gore, 3D render, photorealistic, photograph"
+    },
+    {
+      "key": "view_4_face_closeup",
+      "label": "View 4: Face Close-Up",
+      "path": "output/character_sheet/view_4_face_closeup.png",
+      "seed": 501,
+      "width": 512,
+      "height": 768,
+      "steps": 24,
+      "cfg": 7.0,
+      "sampler_name": "dpmpp_2m",
+      "scheduler": "karras",
+      "checkpoint": "toonyou_beta6.safetensors",
+      "prompt": "1boy, army helmet, Private Dozer, thin young soldier, half-closed sleepy eyes, messy black hair, oversized helmet tilted back, wrinkled olive uniform, cracked phone, face close-up portrait, plain gray background, 2D hand-drawn cartoon, clean bold outlines, flat cel shading, painted background, warm skin tones, cold steel enemies",
+      "suffix": "face close-up portrait, plain gray background",
+      "negative_prompt": "text, watermark, logo, extra fingers, extra limbs, deformed face, blurry, gore, 3D render, photorealistic, photograph"
+    }
+  ],
+  "grid_path": "output/character_sheet/character_sheet_grid.png",
+  "grid_dimensions": {
+    "width": 1096,
+    "height": 1752
+  },
+  "memory_summary": {},
+  "post_free_memory": {
+    "timestamp": 1797436021.069401,
+    "comfy_pids": [
+      7436
+    ],
+    "comfy_rss_bytes": 837681152,
+    "comfy_rss_mb": 798.88,
+    "self_rss_bytes": 43991040,
+    "self_rss_mb": 41.95,
+    "system_available_bytes": 8711241728,
+    "system_total_bytes": 17179869184,
+    "comfy_ram_free_bytes": 8711340032,
+    "comfy_ram_total_bytes": 17179869184,
+    "device_name": "mps",
+    "device_vram_free_bytes": 8711340032,
+    "device_vram_total_bytes": 17179869184
+  }
+}

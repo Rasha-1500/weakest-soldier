@@ -1,0 +1,37 @@
+{
+  "checkpoint": 2,
+  "selected_views": [
+    "view_1_front",
+    "view_2_side",
+    "view_3_three_quarter"
+  ],
+  "references": [
+    {
+      "view_key": "view_1_front",
+      "source_path": "output/character_sheet/view_1_front.png",
+      "input_path": "input/dozer_ref_1.png",
+      "comfy_input_name": "dozer_ref_1.png",
+      "comfy_input_path": "ComfyUI/input/dozer_ref_1.png",
+      "width": 512,
+      "height": 768
+    },
+    {
+      "view_key": "view_2_side",
+      "source_path": "output/character_sheet/view_2_side.png",
+      "input_path": "input/dozer_ref_2.png",
+      "comfy_input_name": "dozer_ref_2.png",
+      "comfy_input_path": "ComfyUI/input/dozer_ref_2.png",
+      "width": 512,
+      "height": 768
+    },
+    {
+      "view_key": "view_3_three_quarter",
+      "source_path": "output/character_sheet/view_3_three_quarter.png",
+      "input_path": "input/dozer_ref_3.png",
+      "comfy_input_name": "dozer_ref_3.png",
+      "comfy_input_path": "ComfyUI/input/dozer_ref_3.png",
+      "width": 512,
+      "height": 768
+    }
+  ]
+}

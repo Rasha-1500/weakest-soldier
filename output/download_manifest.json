@@ -1,0 +1,185 @@
+{
+  "max_budget_bytes": 20000000000,
+  "within_budget": true,
+  "summary_bytes": {
+    "venv_bytes": 2664869520,
+    "comfyui_core_bytes": 161663591,
+    "custom_nodes_bytes": 727491087,
+    "models_bytes": 9113299448,
+    "ckpts_bytes": 163009544,
+    "reference_workflow_bytes": 9510,
+    "total_bytes": 12830342700
+  },
+  "summary_gb": {
+    "venv_bytes": 2.6649,
+    "comfyui_core_bytes": 0.1617,
+    "custom_nodes_bytes": 0.7275,
+    "models_bytes": 9.1133,
+    "ckpts_bytes": 0.163,
+    "reference_workflow_bytes": 0.0,
+    "total_bytes": 12.8303
+  },
+  "custom_node_packs_bytes": {
+    "ComfyUI-Advanced-ControlNet": 1308473,
+    "ComfyUI-AnimateDiff-Evolved": 69768120,
+    "ComfyUI-Frame-Interpolation": 101496353,
+    "ComfyUI-Impact-Pack": 194381212,
+    "ComfyUI-KJNodes": 30931184,
+    "ComfyUI-Manager": 228155862,
+    "ComfyUI-VideoHelperSuite": 1415910,
+    "ComfyUI_IPAdapter_plus": 5751578,
+    "comfyui_controlnet_aux": 94265699
+  },
+  "downloaded_assets": [
+    {
+      "name": "toonyou_beta6.safetensors",
+      "category": "checkpoint",
+      "url": "https://huggingface.co/pbxadb/sd1.5-Models/resolve/main/toonyou_beta6.safetensors",
+      "resolved_url": "https://us.aws.cdn.hf.co/xet-bridge-us/665af0fa3cc6ab1f24b533c9/d763d4f0fc480ed3121dd62de40ebd596e95ef94def02afe4ca57ce1434a5880?X-Xet-Cas-Uid=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27toonyou_beta6.safetensors%3B+filename%3D%22toonyou_beta6.safetensors%22%3B&user_id=public&xip=ujl_OL0J_ic&Expires=1797423795&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjY1YWYwZmEzY2M2YWIxZjI0YjUzM2M5L2Q3NjNkNGYwZmM0ODBlZDMxMjFkZDYyZGU0MGViZDU5NmU5NWVmOTRkZWYwMmFmZTRjYTU3Y2UxNDM0YTU4ODBcXD9YLVhldC1DYXMtVWlkPXB1YmxpYyZyZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3dG9vbnlvdV9iZXRhNi5zYWZldGVuc29ycyUzQitmaWxlbmFtZSUzRCUyMnRvb255b3VfYmV0YTYuc2FmZXRlbnNvcnMlMjIlM0ImdXNlcl9pZD1wdWJsaWMmeGlwPXVqbF9PTDBKX2ljIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJFcG9jaFRpbWUiOjE3OTc0MjM3OTV9fX1dfQ__&Signature=MEQCIEoq6boKElgvhS7JoUXEzwHRrWLKG4IgYqQ53c3hG5KNAiBPRHLuCnZzaV2kCArU201N1hoAoKwh6FjUIwPF--z3Yg__&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256",
+      "local_path": "/Users/nawaidsiddiquirasha/Documents/Antigravity Projects/Weakest Soldier/ComfyUI/models/checkpoints/toonyou_beta6.safetensors",
+      "bytes": 2299933946,
+      "sha256": "e8d456c42e12841e6036ab283f976bb8eff873b8ad6b893945863eed4f80db33",
+      "status": "downloaded"
+    },
+    {
+      "name": "animatediff_lightning_4step_comfyui.safetensors",
+      "category": "animatediff_model",
+      "url": "https://huggingface.co/ByteDance/AnimateDiff-Lightning/resolve/main/animatediff_lightning_4step_comfyui.safetensors",
+      "resolved_url": "https://us.aws.cdn.hf.co/xet-bridge-us/65f98c0619efe1381b9514a5/ac6ea286b9d26bc7732dfef0bb21320f31f6cfc1445d5175bfad70df0fdb59f8?X-Xet-Cas-Uid=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27animatediff_lightning_4step_comfyui.safetensors%3B+filename%3D%22animatediff_lightning_4step_comfyui.safetensors%22%3B&user_id=public&xip=V7D0UC-XTyA&Expires=1797424063&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjVmOThjMDYxOWVmZTEzODFiOTUxNGE1L2FjNmVhMjg2YjlkMjZiYzc3MzJkZmVmMGJiMjEzMjBmMzFmNmNmYzE0NDVkNTE3NWJmYWQ3MGRmMGZkYjU5ZjhcXD9YLVhldC1DYXMtVWlkPXB1YmxpYyZyZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3YW5pbWF0ZWRpZmZfbGlnaHRuaW5nXzRzdGVwX2NvbWZ5dWkuc2FmZXRlbnNvcnMlM0IrZmlsZW5hbWUlM0QlMjJhbmltYXRlZGlmZl9saWdodG5pbmdfNHN0ZXBfY29tZnl1aS5zYWZldGVuc29ycyUyMiUzQiZ1c2VyX2lkPXB1YmxpYyZ4aXA9VjdEMFVDLVhUeUEiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc5NzQyNDA2M319fV19&Signature=MEUCIQCxoxsZ9~g9vxt9qfrOCqJt1pEZSA1PyX7pnAdvfRcRaAIgc1pItKreBC~asGTomx9pjlhl6nH~hK-kDtXD-UY9Oh8_&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256",
+      "local_path": "/Users/nawaidsiddiquirasha/Documents/Antigravity Projects/Weakest Soldier/ComfyUI/models/animatediff_models/animatediff_lightning_4step_comfyui.safetensors",
+      "bytes": 908929664,
+      "sha256": "aeb66ae8ff4a868d31379c3bde3e5e7e510a4d4b565a06ee4f1297e93a561dc5",
+      "status": "downloaded"
+    },
+    {
+      "name": "animatediff_lightning_workflow.json",
+      "category": "reference_workflow",
+      "url": "https://huggingface.co/ByteDance/AnimateDiff-Lightning/resolve/main/comfyui/animatediff_lightning_workflow.json",
+      "resolved_url": "https://huggingface.co/api/resolve-cache/models/ByteDance/AnimateDiff-Lightning/027c893eec01df7330f5d4b733bc9485ee02e8b2/comfyui%2Fanimatediff_lightning_workflow.json?%2FByteDance%2FAnimateDiff-Lightning%2Fresolve%2Fmain%2Fcomfyui%2Fanimatediff_lightning_workflow.json=&etag=%223f569dba5633e5cc563d7d18738a741195bb2111%22",
+      "local_path": "/Users/nawaidsiddiquirasha/Documents/Antigravity Projects/Weakest Soldier/docs/animatediff_lightning_workflow.json",
+      "bytes": 9510,
+      "sha256": "5f9d1d7f9862cb4747c0e20085fe9daec3185960cfa8c8b4d23b485eff1d6afd",
+      "status": "downloaded"
+    },
+    {
+      "name": "v2_lora_PanLeft.ckpt",
+      "category": "motion_lora",
+      "url": "https://huggingface.co/guoyww/animatediff/resolve/main/v2_lora_PanLeft.ckpt",
+      "resolved_url": "https://us.aws.cdn.hf.co/xet-bridge-us/64b65935909fbefc923000c1/a85b6f23d06877cad92f5aff3c0cea92592a985e8d6426b1b6b3dd166bfc77f2?user_id=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27v2_lora_PanLeft.ckpt%3B+filename%3D%22v2_lora_PanLeft.ckpt%22%3B&X-Xet-Cas-Uid=public&xip=V7D0UC-XTyA&Expires=1797424205&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjRiNjU5MzU5MDlmYmVmYzkyMzAwMGMxL2E4NWI2ZjIzZDA2ODc3Y2FkOTJmNWFmZjNjMGNlYTkyNTkyYTk4NWU4ZDY0MjZiMWI2YjNkZDE2NmJmYzc3ZjJcXD91c2VyX2lkPXB1YmxpYyZyZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3djJfbG9yYV9QYW5MZWZ0LmNrcHQlM0IrZmlsZW5hbWUlM0QlMjJ2Ml9sb3JhX1BhbkxlZnQuY2twdCUyMiUzQiZYLVhldC1DYXMtVWlkPXB1YmxpYyZ4aXA9VjdEMFVDLVhUeUEiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc5NzQyNDIwNX19fV19&Signature=MEUCIE999kTD1K~KExA4ce0PioAzN-Hm~cBjfc7cBDDLMZIeAiEAsOIxt9NlUnkMZgHjO6Exwt11Hd4OXmGJD0wbGEHvoiI_&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256",
+      "local_path": "/Users/nawaidsiddiquirasha/Documents/Antigravity Projects/Weakest Soldier/ComfyUI/models/animatediff_motion_lora/v2_lora_PanLeft.ckpt",
+      "bytes": 77474499,
+      "sha256": "ed79025f8bea018c8925f43b6304a27e462335b6ec5e6f8a222c2726153844b3",
+      "status": "downloaded"
+    },
+    {
+      "name": "v2_lora_PanRight.ckpt",
+      "category": "motion_lora",
+      "url": "https://huggingface.co/guoyww/animatediff/resolve/main/v2_lora_PanRight.ckpt",
+      "resolved_url": "https://us.aws.cdn.hf.co/xet-bridge-us/64b65935909fbefc923000c1/7926ee9ab506cefb69c2ff97fa111d42c3b16986d4592bb2950930d612cccfdf?X-Xet-Cas-Uid=public&user_id=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27v2_lora_PanRight.ckpt%3B+filename%3D%22v2_lora_PanRight.ckpt%22%3B&xip=V7D0UC-XTyA&Expires=1797424218&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjRiNjU5MzU5MDlmYmVmYzkyMzAwMGMxLzc5MjZlZTlhYjUwNmNlZmI2OWMyZmY5N2ZhMTExZDQyYzNiMTY5ODZkNDU5MmJiMjk1MDkzMGQ2MTJjY2NmZGZcXD9YLVhldC1DYXMtVWlkPXB1YmxpYyZ1c2VyX2lkPXB1YmxpYyZyZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3djJfbG9yYV9QYW5SaWdodC5ja3B0JTNCK2ZpbGVuYW1lJTNEJTIydjJfbG9yYV9QYW5SaWdodC5ja3B0JTIyJTNCJnhpcD1WN0QwVUMtWFR5QSIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiRXBvY2hUaW1lIjoxNzk3NDI0MjE4fX19XX0_&Signature=MEQCIH1G2gWxklx7Qib0zh6jmPLdeVjHNePUKNTXBlt4xXXCAiB6Ubjshg0QBrD82vguhiW~Cpt1nz~5LkCG3kEoqo2bpA__&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256",
+      "local_path": "/Users/nawaidsiddiquirasha/Documents/Antigravity Projects/Weakest Soldier/ComfyUI/models/animatediff_motion_lora/v2_lora_PanRight.ckpt",
+      "bytes": 77474499,
+      "sha256": "f4eb9154623c628c76dbd83109f125617c985490fec36ddca5464eb61ac7f6d5",
+      "status": "downloaded"
+    },
+    {
+      "name": "v2_lora_TiltUp.ckpt",
+      "category": "motion_lora",
+      "url": "https://huggingface.co/guoyww/animatediff/resolve/main/v2_lora_TiltUp.ckpt",
+      "resolved_url": "https://us.aws.cdn.hf.co/xet-bridge-us/64b65935909fbefc923000c1/a661dfe95afd3f3e1bf552fa98d492fd24201c392564af13e50707a150cb7cfc?xip=V7D0UC-XTyA&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27v2_lora_TiltUp.ckpt%3B+filename%3D%22v2_lora_TiltUp.ckpt%22%3B&user_id=public&X-Xet-Cas-Uid=public&Expires=1797424237&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjRiNjU5MzU5MDlmYmVmYzkyMzAwMGMxL2E2NjFkZmU5NWFmZDNmM2UxYmY1NTJmYTk4ZDQ5MmZkMjQyMDFjMzkyNTY0YWYxM2U1MDcwN2ExNTBjYjdjZmNcXD94aXA9VjdEMFVDLVhUeUEmcmVzcG9uc2UtY29udGVudC1kaXNwb3NpdGlvbj1pbmxpbmUlM0IrZmlsZW5hbWUlMkElM0RVVEYtOCUyNyUyN3YyX2xvcmFfVGlsdFVwLmNrcHQlM0IrZmlsZW5hbWUlM0QlMjJ2Ml9sb3JhX1RpbHRVcC5ja3B0JTIyJTNCJnVzZXJfaWQ9cHVibGljJlgtWGV0LUNhcy1VaWQ9cHVibGljIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJFcG9jaFRpbWUiOjE3OTc0MjQyMzd9fX1dfQ__&Signature=MEUCICCei-mwRwrv7W61TicbnGAtLxKrxetFhGzfffb7GrmrAiEA1VvNht~Mgt26sVH~5FSzVAh4xSiram4Omt2yqiKJIA8_&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256",
+      "local_path": "/Users/nawaidsiddiquirasha/Documents/Antigravity Projects/Weakest Soldier/ComfyUI/models/animatediff_motion_lora/v2_lora_TiltUp.ckpt",
+      "bytes": 77474499,
+      "sha256": "c0ee2f181fc69d7fe26e013ad5cfea11f25cb9f5e8fded3c9942b61803cd6c3d",
+      "status": "downloaded"
+    },
+    {
+      "name": "v2_lora_ZoomIn.ckpt",
+      "category": "motion_lora",
+      "url": "https://huggingface.co/guoyww/animatediff/resolve/main/v2_lora_ZoomIn.ckpt",
+      "resolved_url": "https://us.aws.cdn.hf.co/xet-bridge-us/64b65935909fbefc923000c1/9d8256520759653f2f1c2758cf5e8c3428680fe430e44dc40cdb958c8852074a?user_id=public&X-Xet-Cas-Uid=public&xip=V7D0UC-XTyA&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27v2_lora_ZoomIn.ckpt%3B+filename%3D%22v2_lora_ZoomIn.ckpt%22%3B&Expires=1797424258&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjRiNjU5MzU5MDlmYmVmYzkyMzAwMGMxLzlkODI1NjUyMDc1OTY1M2YyZjFjMjc1OGNmNWU4YzM0Mjg2ODBmZTQzMGU0NGRjNDBjZGI5NThjODg1MjA3NGFcXD91c2VyX2lkPXB1YmxpYyZYLVhldC1DYXMtVWlkPXB1YmxpYyZ4aXA9VjdEMFVDLVhUeUEmcmVzcG9uc2UtY29udGVudC1kaXNwb3NpdGlvbj1pbmxpbmUlM0IrZmlsZW5hbWUlMkElM0RVVEYtOCUyNyUyN3YyX2xvcmFfWm9vbUluLmNrcHQlM0IrZmlsZW5hbWUlM0QlMjJ2Ml9sb3JhX1pvb21Jbi5ja3B0JTIyJTNCIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJFcG9jaFRpbWUiOjE3OTc0MjQyNTh9fX1dfQ__&Signature=MEQCIDyIYr2i4vj801sE1Y0CQJutQbJtRBca4PY4sIn1kB2YAiBNAlsqVTM3CMlbadqCBE16fcTdNDXb9iMXhA3dfrli0w__&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256",
+      "local_path": "/Users/nawaidsiddiquirasha/Documents/Antigravity Projects/Weakest Soldier/ComfyUI/models/animatediff_motion_lora/v2_lora_ZoomIn.ckpt",
+      "bytes": 77474499,
+      "sha256": "70ce8b9057b173b9249c48aca5d66c8aa1d8aaa040fda394e50e37f3e278195e",
+      "status": "downloaded"
+    },
+    {
+      "name": "v2_lora_ZoomOut.ckpt",
+      "category": "motion_lora",
+      "url": "https://huggingface.co/guoyww/animatediff/resolve/main/v2_lora_ZoomOut.ckpt",
+      "resolved_url": "https://us.aws.cdn.hf.co/xet-bridge-us/64b65935909fbefc923000c1/54f231b8b038bf4b8c9b2f616e0c0ebc504eb68cbedefa539e84fabd8efe0e9b?X-Xet-Cas-Uid=public&user_id=public&xip=V7D0UC-XTyA&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27v2_lora_ZoomOut.ckpt%3B+filename%3D%22v2_lora_ZoomOut.ckpt%22%3B&Expires=1797424285&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjRiNjU5MzU5MDlmYmVmYzkyMzAwMGMxLzU0ZjIzMWI4YjAzOGJmNGI4YzliMmY2MTZlMGMwZWJjNTA0ZWI2OGNiZWRlZmE1MzllODRmYWJkOGVmZTBlOWJcXD9YLVhldC1DYXMtVWlkPXB1YmxpYyZ1c2VyX2lkPXB1YmxpYyZ4aXA9VjdEMFVDLVhUeUEmcmVzcG9uc2UtY29udGVudC1kaXNwb3NpdGlvbj1pbmxpbmUlM0IrZmlsZW5hbWUlMkElM0RVVEYtOCUyNyUyN3YyX2xvcmFfWm9vbU91dC5ja3B0JTNCK2ZpbGVuYW1lJTNEJTIydjJfbG9yYV9ab29tT3V0LmNrcHQlMjIlM0IiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc5NzQyNDI4NX19fV19&Signature=MEUCIQCN-cx2WDd7kVIJ9Lr1n78MQyDWseT45GbHeCdEYvAcagIgMX5-ZgLa5NOI61XbAA0GTtRIzfC3w4LsgDheL9Ngl1M_&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256",
+      "local_path": "/Users/nawaidsiddiquirasha/Documents/Antigravity Projects/Weakest Soldier/ComfyUI/models/animatediff_motion_lora/v2_lora_ZoomOut.ckpt",
+      "bytes": 77474499,
+      "sha256": "4172fb2d36410ef638ae0e29d604b66c11ee44b94db9c7cc5ee34d7f865c55d9",
+      "status": "downloaded"
+    },
+    {
+      "name": "control_v11p_sd15_openpose.pth",
+      "category": "controlnet",
+      "url": "https://huggingface.co/lllyasviel/ControlNet-v1-1/resolve/main/control_v11p_sd15_openpose.pth",
+      "resolved_url": "https://us.aws.cdn.hf.co/xet-bridge-us/6437337f535846fc73640937/8383832959b1e8b37660c5f236ab449c0d760a9df1db4c481cb881debf110d21?response-content-disposition=inline%3B+filename*%3DUTF-8%27%27control_v11p_sd15_openpose.pth%3B+filename%3D%22control_v11p_sd15_openpose.pth%22%3B&X-Xet-Cas-Uid=public&user_id=public&xip=ujl_OL0J_ic&Expires=1797428148&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjQzNzMzN2Y1MzU4NDZmYzczNjQwOTM3LzgzODM4MzI5NTliMWU4YjM3NjYwYzVmMjM2YWI0NDljMGQ3NjBhOWRmMWRiNGM0ODFjYjg4MWRlYmYxMTBkMjFcXD9yZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3Y29udHJvbF92MTFwX3NkMTVfb3BlbnBvc2UucHRoJTNCK2ZpbGVuYW1lJTNEJTIyY29udHJvbF92MTFwX3NkMTVfb3BlbnBvc2UucHRoJTIyJTNCJlgtWGV0LUNhcy1VaWQ9cHVibGljJnVzZXJfaWQ9cHVibGljJnhpcD11amxfT0wwSl9pYyIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiRXBvY2hUaW1lIjoxNzk3NDI4MTQ4fX19XX0_&Signature=MEUCIDhkaIYT-lTo2AmqMsTytLRkfzH04IMwP3ha7mGs8iRfAiEAqCglkyKe9ggLYIBLy1smNGSo9JisdLIvpEciwlU2Xcs_&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256",
+      "local_path": "/Users/nawaidsiddiquirasha/Documents/Antigravity Projects/Weakest Soldier/ComfyUI/models/controlnet/control_v11p_sd15_openpose.pth",
+      "bytes": 1445235707,
+      "sha256": "db97becd92cd19aff71352a60e93c2508decba3dee64f01f686727b9b406a9dd",
+      "status": "downloaded"
+    },
+    {
+      "name": "control_v11f1p_sd15_depth.pth",
+      "category": "controlnet",
+      "url": "https://huggingface.co/lllyasviel/ControlNet-v1-1/resolve/main/control_v11f1p_sd15_depth.pth",
+      "resolved_url": "https://us.aws.cdn.hf.co/xet-bridge-us/6437337f535846fc73640937/17733a004c40519905140df95a085fbb1ffb47a2e7c4922d2ee4a0e80205c2ae?X-Xet-Cas-Uid=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27control_v11f1p_sd15_depth.pth%3B+filename%3D%22control_v11f1p_sd15_depth.pth%22%3B&user_id=public&xip=ujl_OL0J_ic&Expires=1797428188&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjQzNzMzN2Y1MzU4NDZmYzczNjQwOTM3LzE3NzMzYTAwNGM0MDUxOTkwNTE0MGRmOTVhMDg1ZmJiMWZmYjQ3YTJlN2M0OTIyZDJlZTRhMGU4MDIwNWMyYWVcXD9YLVhldC1DYXMtVWlkPXB1YmxpYyZyZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3Y29udHJvbF92MTFmMXBfc2QxNV9kZXB0aC5wdGglM0IrZmlsZW5hbWUlM0QlMjJjb250cm9sX3YxMWYxcF9zZDE1X2RlcHRoLnB0aCUyMiUzQiZ1c2VyX2lkPXB1YmxpYyZ4aXA9dWpsX09MMEpfaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc5NzQyODE4OH19fV19&Signature=MEUCIQCUP0H-5sANurT4g67tLW8lAIIjFlAawV89HUx0hr5nxAIgCgwvzi5yIhmKDjxx3GfEteUxVJX0DQFW3gccPMAqEfI_&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256",
+      "local_path": "/Users/nawaidsiddiquirasha/Documents/Antigravity Projects/Weakest Soldier/ComfyUI/models/controlnet/control_v11f1p_sd15_depth.pth",
+      "bytes": 1445235365,
+      "sha256": "761077ffe369fe8cf16ae353f8226bd4ca29805b161052f82c0170c7b50f1d99",
+      "status": "downloaded"
+    },
+    {
+      "name": "ip-adapter-plus_sd15.safetensors",
+      "category": "ipadapter",
+      "url": "https://huggingface.co/h94/IP-Adapter/resolve/main/models/ip-adapter-plus_sd15.safetensors",
+      "resolved_url": "https://us.aws.cdn.hf.co/xet-bridge-us/64dc4d731d19239f50867b34/aadfe545dcd746c45806b41558d828b7b3fae0630bda79a815e396c5b9a5ade7?X-Xet-Cas-Uid=public&user_id=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27ip-adapter-plus_sd15.safetensors%3B+filename%3D%22ip-adapter-plus_sd15.safetensors%22%3B&xip=ujl_OL0J_ic&Expires=1797428402&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjRkYzRkNzMxZDE5MjM5ZjUwODY3YjM0L2FhZGZlNTQ1ZGNkNzQ2YzQ1ODA2YjQxNTU4ZDgyOGI3YjNmYWUwNjMwYmRhNzlhODE1ZTM5NmM1YjlhNWFkZTdcXD9YLVhldC1DYXMtVWlkPXB1YmxpYyZ1c2VyX2lkPXB1YmxpYyZyZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3aXAtYWRhcHRlci1wbHVzX3NkMTUuc2FmZXRlbnNvcnMlM0IrZmlsZW5hbWUlM0QlMjJpcC1hZGFwdGVyLXBsdXNfc2QxNS5zYWZldGVuc29ycyUyMiUzQiZ4aXA9dWpsX09MMEpfaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc5NzQyODQwMn19fV19&Signature=MEYCIQCOyId8pMPIalvQtbBv2h4KWvtHe4rWcGe5zlNMUDrD8gIhAPk8BuOLbRgfhHO3t4iT-~A26MSYGFOv5flU2BL3Jv-v&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256",
+      "local_path": "/Users/nawaidsiddiquirasha/Documents/Antigravity Projects/Weakest Soldier/ComfyUI/models/ipadapter/ip-adapter-plus_sd15.safetensors",
+      "bytes": 98183288,
+      "sha256": "a1c250be40455cc61a43da1201ec3f1edaea71214865fb47f57927e06cbe4996",
+      "status": "downloaded"
+    },
+    {
+      "name": "CLIP-ViT-H-14-laion2B-s32B-b79K.safetensors",
+      "category": "clip_vision",
+      "url": "https://huggingface.co/h94/IP-Adapter/resolve/main/models/image_encoder/model.safetensors",
+      "resolved_url": "https://us.aws.cdn.hf.co/xet-bridge-us/64dc4d731d19239f50867b34/1686fef5ab13a4c8dcc32876ef7b557b296cb78ec2f1ec259360ae9135044209?response-content-disposition=inline%3B+filename*%3DUTF-8%27%27model.safetensors%3B+filename%3D%22model.safetensors%22%3B&xip=ujl_OL0J_ic&user_id=public&X-Xet-Cas-Uid=public&Expires=1797428417&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjRkYzRkNzMxZDE5MjM5ZjUwODY3YjM0LzE2ODZmZWY1YWIxM2E0YzhkY2MzMjg3NmVmN2I1NTdiMjk2Y2I3OGVjMmYxZWMyNTkzNjBhZTkxMzUwNDQyMDlcXD9yZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3bW9kZWwuc2FmZXRlbnNvcnMlM0IrZmlsZW5hbWUlM0QlMjJtb2RlbC5zYWZldGVuc29ycyUyMiUzQiZ4aXA9dWpsX09MMEpfaWMmdXNlcl9pZD1wdWJsaWMmWC1YZXQtQ2FzLVVpZD1wdWJsaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc5NzQyODQxN319fV19&Signature=MEUCIQDNw443gPWgb-nN4W4guEZNf-gm2IdXBr3c3yMiPkfNUQIgFIalSc5uCnz8Yvu87yBrUs5i0ytEMeyuj-CyFfNVsx8_&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256",
+      "local_path": "/Users/nawaidsiddiquirasha/Documents/Antigravity Projects/Weakest Soldier/ComfyUI/models/clip_vision/CLIP-ViT-H-14-laion2B-s32B-b79K.safetensors",
+      "bytes": 2528373448,
+      "sha256": "6ca9667da1ca9e0b0f75e46bb030f7e011f44f86cbfb8d5a36590fcd7507b030",
+      "status": "downloaded"
+    },
+    {
+      "name": "rife49.pth",
+      "category": "vfi_ckpt",
+      "url": "https://huggingface.co/hfmaster/models-moved/resolve/main/rife/rife49.pth",
+      "resolved_url": "https://us.aws.cdn.hf.co/xet-bridge-us/63a88afba8066873e91d6431/c41df6156c02cecd0a49268ac23a6a5f810329ff3a70ceac5ee554ecea257819?X-Xet-Cas-Uid=public&xip=ujl_OL0J_ic&user_id=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27rife49.pth%3B+filename%3D%22rife49.pth%22%3B&Expires=1797428819&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjNhODhhZmJhODA2Njg3M2U5MWQ2NDMxL2M0MWRmNjE1NmMwMmNlY2QwYTQ5MjY4YWMyM2E2YTVmODEwMzI5ZmYzYTcwY2VhYzVlZTU1NGVjZWEyNTc4MTlcXD9YLVhldC1DYXMtVWlkPXB1YmxpYyZ4aXA9dWpsX09MMEpfaWMmdXNlcl9pZD1wdWJsaWMmcmVzcG9uc2UtY29udGVudC1kaXNwb3NpdGlvbj1pbmxpbmUlM0IrZmlsZW5hbWUlMkElM0RVVEYtOCUyNyUyN3JpZmU0OS5wdGglM0IrZmlsZW5hbWUlM0QlMjJyaWZlNDkucHRoJTIyJTNCIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJFcG9jaFRpbWUiOjE3OTc0Mjg4MTl9fX1dfQ__&Signature=MEQCIFAadA9WqOtqoM9yrdztsvss5xI-e76vJI7D-SG3pCZVAiBunFstOJCHcUzIf6~Es-WnCOwr0wPV4Pbr3iGqFHkkjw__&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256",
+      "local_path": "/Users/nawaidsiddiquirasha/Documents/Antigravity Projects/Weakest Soldier/ComfyUI/custom_nodes/ComfyUI-Frame-Interpolation/ckpts/rife/rife49.pth",
+      "bytes": 21345274,
+      "sha256": "e55fd00f3cc184e3c65961f4bb827a9da022e78eed36b055242c0ac30000d533",
+      "status": "downloaded"
+    },
+    {
+      "name": "film_net_fp32.pt",
+      "category": "vfi_ckpt",
+      "url": "https://github.com/dajes/frame-interpolation-pytorch/releases/download/v1.0.0/film_net_fp32.pt",
+      "resolved_url": "https://release-assets.githubusercontent.com/github-production-release-asset/592510816/7abba79f-7e1e-420f-8514-ac2726d6b1af?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-16T13%3A27%3A52Z&rscd=attachment%3B+filename%3Dfilm_net_fp32.pt&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-16T12%3A27%3A47Z&ske=2026-12-16T13%3A27%3A52Z&sks=b&skv=2018-11-09&sig=WNSWbtwDW1vbPkvhXMKwHv4zpl7Ski2lYXaFOHz%2BI2A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzQyODgyNCwibmJmIjoxNzk3NDI1MjI0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jNNm2RrLlbB94hba3Wme9O98Iaoc1k4Y5tyKONqRSM4&response-content-disposition=attachment%3B%20filename%3Dfilm_net_fp32.pt&response-content-type=application%2Foctet-stream",
+      "local_path": "/Users/nawaidsiddiquirasha/Documents/Antigravity Projects/Weakest Soldier/ComfyUI/custom_nodes/ComfyUI-Frame-Interpolation/ckpts/film/film_net_fp32.pt",
+      "bytes": 137905674,
+      "sha256": "10aadc0d25ad586e3af7dd7703f75ec1186fbfe2e11c0d219d30ecfe2db10aa3",
+      "status": "downloaded"
+    },
+    {
+      "name": "face_landmarker.task",
+      "category": "aux_ckpt",
+      "url": "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/latest/face_landmarker.task",
+      "resolved_url": "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/latest/face_landmarker.task",
+      "local_path": "/Users/nawaidsiddiquirasha/Documents/Antigravity Projects/Weakest Soldier/ComfyUI/custom_nodes/comfyui_controlnet_aux/ckpts/mediapipe/face_landmarker.task",
+      "bytes": 3758596,
+      "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+      "status": "downloaded"
+    }
+  ]
+}

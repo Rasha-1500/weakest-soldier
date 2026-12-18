@@ -1,0 +1,16 @@
+# Environments & installed ComfyUI / models (reproducible via scripts/setup_env.py & output/download_manifest.json)
+venv/
+ComfyUI/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Heavy raw/intermediate frame caches
+output/comfy_raw/
+output/comfyui_server.log
+output/interpolated/final_frames/
+output/interpolated/shots/
+output/shots/*/frames/
+output/shots/*/base_frames/
+output/shots/*/facemesh_probe/
+output/shots_archive/

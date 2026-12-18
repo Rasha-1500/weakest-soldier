@@ -1,0 +1,235 @@
+{
+  "title": "Humanity's Weakest Soldier",
+  "vfi_requested": "auto",
+  "vfi_backend": "AUTO",
+  "vfi_checkpoint": "rife49.pth",
+  "vfi_fallback_reason": null,
+  "font_used": "TTNorms-Black.otf",
+  "chunk_size": 48,
+  "chunks_processed": 32,
+  "vhs_frames_per_batch": 48,
+  "total_frames": 1440,
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "duration_s": 60.0,
+  "shots": [
+    {
+      "shot_id": "1A",
+      "backend": "existing",
+      "frames_8fps": 28,
+      "frames_24fps": 84,
+      "global_range": [
+        0,
+        84
+      ]
+    },
+    {
+      "shot_id": "1B",
+      "backend": "existing",
+      "frames_8fps": 28,
+      "frames_24fps": 84,
+      "global_range": [
+        84,
+        168
+      ]
+    },
+    {
+      "shot_id": "2A",
+      "backend": "existing",
+      "frames_8fps": 28,
+      "frames_24fps": 84,
+      "global_range": [
+        168,
+        252
+      ]
+    },
+    {
+      "shot_id": "2B",
+      "backend": "existing",
+      "frames_8fps": 28,
+      "frames_24fps": 84,
+      "global_range": [
+        252,
+        336
+      ]
+    },
+    {
+      "shot_id": "3A",
+      "backend": "existing",
+      "frames_8fps": 32,
+      "frames_24fps": 96,
+      "global_range": [
+        336,
+        432
+      ]
+    },
+    {
+      "shot_id": "3B",
+      "backend": "existing",
+      "frames_8fps": 32,
+      "frames_24fps": 96,
+      "global_range": [
+        432,
+        528
+      ]
+    },
+    {
+      "shot_id": "4A",
+      "backend": "existing",
+      "frames_8fps": 32,
+      "frames_24fps": 96,
+      "global_range": [
+        528,
+        624
+      ]
+    },
+    {
+      "shot_id": "4B",
+      "backend": "existing",
+      "frames_8fps": 32,
+      "frames_24fps": 96,
+      "global_range": [
+        624,
+        720
+      ]
+    },
+    {
+      "shot_id": "5A",
+      "backend": "existing",
+      "frames_8fps": 28,
+      "frames_24fps": 84,
+      "global_range": [
+        720,
+        804
+      ]
+    },
+    {
+      "shot_id": "5B",
+      "backend": "existing",
+      "frames_8fps": 28,
+      "frames_24fps": 84,
+      "global_range": [
+        804,
+        888
+      ]
+    },
+    {
+      "shot_id": "6A",
+      "backend": "existing",
+      "frames_8fps": 28,
+      "frames_24fps": 84,
+      "global_range": [
+        888,
+        972
+      ]
+    },
+    {
+      "shot_id": "6B",
+      "backend": "existing",
+      "frames_8fps": 28,
+      "frames_24fps": 84,
+      "global_range": [
+        972,
+        1056
+      ]
+    },
+    {
+      "shot_id": "7A",
+      "backend": "existing",
+      "frames_8fps": 32,
+      "frames_24fps": 96,
+      "global_range": [
+        1056,
+        1152
+      ]
+    },
+    {
+      "shot_id": "7B",
+      "backend": "existing",
+      "frames_8fps": 32,
+      "frames_24fps": 96,
+      "global_range": [
+        1152,
+        1248
+      ]
+    },
+    {
+      "shot_id": "8A",
+      "backend": "existing",
+      "frames_8fps": 32,
+      "frames_24fps": 96,
+      "global_range": [
+        1248,
+        1344
+      ]
+    },
+    {
+      "shot_id": "8B",
+      "backend": "existing",
+      "frames_8fps": 32,
+      "frames_24fps": 96,
+      "global_range": [
+        1344,
+        1440
+      ]
+    }
+  ],
+  "captions": [],
+  "overlays": [],
+  "audio_skipped": true,
+  "audio_reason": "User confirmed no audio work required",
+  "audio": {
+    "audio_skipped": true,
+    "audio_reason": "User confirmed no audio work required",
+    "source_path": null,
+    "used_path": null,
+    "original_duration_s": null,
+    "used_duration_s": null,
+    "deviation_from_60s": null,
+    "normalized_to_60s": false
+  },
+  "vhs_export_prompt_id": "170af8b1-48b6-4f0e-be7c-00a00bbe6342",
+  "vhs_raw_output": {
+    "filename": "weakest_soldier_1797519800_00001.mp4",
+    "subfolder": "",
+    "type": "output",
+    "format": "video/h264-mp4",
+    "frame_rate": 24.0,
+    "workflow": "weakest_soldier_1797519800_00001.png",
+    "fullpath": "/Users/nawaidsiddiquirasha/Documents/Antigravity Projects/Weakest Soldier/output/comfy_raw/weakest_soldier_1797519800_00001.mp4",
+    "metadata": {
+      "kind": "video",
+      "width": 1920,
+      "height": 1080,
+      "duration": 60.0,
+      "fps": 24.0,
+      "frame_count": 1440
+    }
+  },
+  "output_mp4": "output/weakest_soldier.mp4",
+  "final_mp4_probe": {
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "fps_fraction": "24/1",
+    "frame_count": 1440,
+    "duration_s": 60.0,
+    "has_audio": false,
+    "audio_codec": null,
+    "audio_duration_s": null,
+    "size_bytes": 73724706
+  },
+  "memory_summary": {
+    "samples": 427,
+    "peak_comfy_rss_bytes": 7453523968,
+    "peak_comfy_rss_mb": 7108.23,
+    "peak_self_rss_bytes": 97419264,
+    "peak_self_rss_mb": 92.91,
+    "min_comfy_ram_free_bytes": 3370008576,
+    "min_comfy_ram_free_mb": 3213.89
+  },
+  "elapsed_s": 220.43
+}

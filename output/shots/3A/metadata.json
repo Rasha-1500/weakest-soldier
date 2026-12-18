@@ -1,0 +1,197 @@
+{
+  "shot_id": "3A",
+  "output_key": "3A",
+  "pilot": false,
+  "frames": 32,
+  "width": 768,
+  "height": 432,
+  "oom_fallback_used": false,
+  "seed": 1005,
+  "camera_lora": "PanRight",
+  "motion_lora_file": "v2_lora_PanRight.ckpt",
+  "has_dozer": false,
+  "openpose_video": null,
+  "depth_image": null,
+  "face_fix_mode": "skipped",
+  "mediapipe_detected_frames": 0,
+  "stage1_duration_s": 531.73,
+  "stage2_duration_s": 0.0,
+  "total_duration_s": 532.1,
+  "stage1_prompt_id": "06d80292-2a68-4465-8fbf-768ca8196ba8",
+  "stage2_prompt_id": null,
+  "frames_dir": "output/shots/3A/frames",
+  "base_frames_dir": "output/shots/3A/base_frames",
+  "video_path": "output/shots/3A/3A.mp4",
+  "preview_grid_path": "output/shots/3A/preview_grid.png",
+  "memory_summary": {
+    "samples": 1030,
+    "peak_comfy_rss_bytes": 3370696704,
+    "peak_comfy_rss_mb": 3214.55,
+    "peak_self_rss_bytes": 92585984,
+    "peak_self_rss_mb": 88.3,
+    "min_comfy_ram_free_bytes": 221642752,
+    "min_comfy_ram_free_mb": 211.38
+  },
+  "post_free_memory": {
+    "timestamp": 1797441704.402874,
+    "comfy_pids": [
+      10541
+    ],
+    "comfy_rss_bytes": 643170304,
+    "comfy_rss_mb": 613.38,
+    "self_rss_bytes": 23347200,
+    "self_rss_mb": 22.27,
+    "system_available_bytes": 13046906880,
+    "system_total_bytes": 17179869184,
+    "comfy_ram_free_bytes": 13046906880,
+    "comfy_ram_total_bytes": 17179869184,
+    "device_name": "mps",
+    "device_vram_free_bytes": 13046906880,
+    "device_vram_total_bytes": 17179869184
+  },
+  "workflows": {
+    "stage1": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "toonyou_beta6.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "text": "2D hand-drawn cartoon, clean bold outlines, flat cel shading, painted background, warm skin tones, cold steel enemies, soldiers hacking through dense jungle, sweating, green light shafts, side view, wide side view, army facing screen right",
+          "clip": [
+            "1",
+            1
+          ]
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "text": "text, watermark, logo, extra fingers, extra limbs, deformed face, blurry, gore, 3D render, photorealistic, photograph",
+          "clip": [
+            "1",
+            1
+          ]
+        }
+      },
+      "4": {
+        "class_type": "EmptyLatentImage",
+        "inputs": {
+          "width": 768,
+          "height": 432,
+          "batch_size": 32
+        }
+      },
+      "20": {
+        "class_type": "ADE_AnimateDiffUniformContextOptions",
+        "inputs": {
+          "context_length": 16,
+          "context_stride": 1,
+          "context_overlap": 4,
+          "context_schedule": "uniform",
+          "closed_loop": false,
+          "fuse_method": "flat"
+        }
+      },
+      "21": {
+        "class_type": "ADE_AnimateDiffLoRALoader",
+        "inputs": {
+          "name": "v2_lora_PanRight.ckpt",
+          "strength": 0.7
+        }
+      },
+      "22": {
+        "class_type": "ADE_AnimateDiffLoaderGen1",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "model_name": "animatediff_lightning_4step_comfyui.safetensors",
+          "beta_schedule": "sqrt_linear (AnimateDiff)",
+          "context_options": [
+            "20",
+            0
+          ],
+          "motion_lora": [
+            "21",
+            0
+          ]
+        }
+      },
+      "40": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "22",
+            0
+          ],
+          "seed": 1005,
+          "steps": 4,
+          "cfg": 1.5,
+          "sampler_name": "euler",
+          "scheduler": "sgm_uniform",
+          "positive": [
+            "2",
+            0
+          ],
+          "negative": [
+            "3",
+            0
+          ],
+          "latent_image": [
+            "4",
+            0
+          ],
+          "denoise": 1.0
+        }
+      },
+      "41": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "40",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "42": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "41",
+            0
+          ],
+          "filename_prefix": "shots/3A_base/frame"
+        }
+      },
+      "43": {
+        "class_type": "VHS_VideoCombine",
+        "inputs": {
+          "images": [
+            "41",
+            0
+          ],
+          "frame_rate": 8.0,
+          "loop_count": 0,
+          "filename_prefix": "shots/3A_base/preview",
+          "format": "video/h264-mp4",
+          "pix_fmt": "yuv420p",
+          "crf": 19,
+          "save_metadata": true,
+          "trim_to_audio": false,
+          "pingpong": false,
+          "save_output": true
+        }
+      }
+    },
+    "stage2": null
+  }
+}
