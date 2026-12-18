@@ -65,3 +65,13 @@
 1. **Rebuild Character Sheet**: Use tired/gloomy cartoon cues (`dark eye bags, droopy eyelids, exhausted slouch, gloomy frown, oversized tilted helmet`), block `serious, stoic, handsome, anime` in `NEGATIVE`, and confirm Dozer's look before rendering shots.
 2. **Fix Prompts & Subject Isolation**: Remove `"cold steel enemies"` from global `STYLE`, place `camera + shot size` first within 77 tokens, add `1boy, solo` to solo shots, and use regional/masked IPAdapter on crowd shots.
 3. **Drive Real Acting**: Add `input/<id>.mp4` OpenPose blocking for physical acting beats, upgrade from `4-step CFG 1.5` to `8-step` or a full SD1.5 motion module (`20+` steps, `CFG 6–7`), lower IPAdapter weight (`0.4–0.5`, `start_at: 0.25–0.35`), and disable `DetailerForEach` on wide/medium shots.
+
+---
+
+## 4. Locked User Feedback & Requirements for Next Rebuild
+- **Recommended Architecture (Option B)**: Hybrid 2D articulated/layered character sprites + ComfyUI cel-shaded backgrounds + optional low-denoise AI polish + `RIFE` `24 fps` smoothing.
+- **Focal Character & Cast**: Dozer must be the clear spotlight with a **tired, gloomy look** and **6 expressive facial states** (`gloomy_baseline`, `asleep_relaxed`, `deadpan_serious`, `horrified_strain`, `relieved_smile`, `awkward_proud`). Supporting characters (**Sergeant `2A`**, **Officer `4B`**, **General `8A`**, and **Background Army**) must be visually distinct—zero clones.
+- **100% Animated, Non-Static Rule**: Every single shot (`1A`–`8B`) must have continuous articulated character movement, facial acting, prop interaction, and animated environments across all frames—**no static holds, no sliding cutouts, and no frozen tail-frame repeats at cuts**.
+- **Audio & Text**: Use `audio/background.mp3` (`60s`) with **no narrator/dialogue captions and no screen text overlays** (`--no-captions --no-overlays`).
+- **Pause for Approval**: First build and show Dozer's tired/gloomy character & expression sheet (plus supporting cast) for approval before rendering shots, then test 1 pilot shot before rendering all 16.
+
